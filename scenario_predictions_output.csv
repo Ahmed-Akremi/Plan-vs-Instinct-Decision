@@ -1,0 +1,5 @@
+Scenario,Risk,Trust_Level,Time_Pressure,Chaos_Level,Plan_Integrity,Predicted_Decision,Confidence,Plan_Probability,Improvise_Probability
+High Risk Plan Failing,0.8,0.5,0.6,0.7,0.2,Improvise,0.87,0.13,0.87
+Low Pressure Good Plan,0.3,0.8,0.2,0.2,0.9,Plan,0.92,0.92,0.08
+Critical Time Pressure,0.6,0.4,0.95,0.8,0.5,Improvise,0.84,0.16,0.84
+Balanced Situation,0.5,0.6,0.5,0.5,0.5,Improvise,0.63,0.37,0.63

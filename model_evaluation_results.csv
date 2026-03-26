@@ -1,0 +1,6 @@
+Metric,Value
+Accuracy,0.968
+Precision (Plan),0.99
+Recall (Plan),0.96
+Precision (Improvise),0.96
+Recall (Improvise),0.99
